@@ -1,0 +1,56 @@
+
+// P-T curve is per unit of rated Pmpp vs temperature
+// This one is for a Pmpp stated at 25 deg
+New XYCurve.MyPvsT  npts=4  xarray=[0  25  75  100]  yarray=[1.2  1.0  0.8  0.6]
+!===========================================================
+// efficiency curve is per unit eff vs per unit power (Defining 4 or 5 points are enough for whole curve)
+New XYCurve.MyEff  npts=4  xarray=[0.1  0.2  0.4  1.0]  yarray=[0.86  0.9  0.93  0.97]
+
+!============================================================
+!Define temperature and irradiance curves
+New LoadShape.MyIrrad npts=24 interval=1
+~ mult=(file=LoadShape_Irradiance_24.csv)
+New Tshape.MyTemp npts=24 interval=1
+~ temp=(file=LoadShape_Temperature_24.csv)
+!New LoadShape.MyDuty npts=24 interval=1
+!~ mult=(0 0 0 0 0 0 0 0 0 0 0 0)
+
+!============================================================
+! Define PV systems
+
+!PV 1 at Bus 108
+New Line.L108pv phases=3 Bus1=108 Bus2=108pv r1=1e-3 r0=1e-3 x1=0.000 x0=0.000 c1=0.000 c0=0.000 Length=0.001
+New PVSystem.PV1 phases=3 bus1=108pv kV=4.16 kVA=2500 irrad=1 Pmpp=1745
+//New PVSystem.PV1 phases=3 bus1=108 kV=4.16 kVA=2500 irrad=1 Pmpp=65535
+~ temperature=25 PF=1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad Tdaily=MyTemp
+!~ duty=MyDuty DutyStart=12
+
+!Open object=Line.L108pv term=2 !This is the command to open the switch
+
+!PV 2 at Bus 83
+New Line.L83pv phases=3 Bus1=83 Bus2=83pv r1=1e-3 r0=1e-3 x1=0.000 x0=0.000 c1=0.000 c0=0.000 Length=0.001
+New PVSystem.PV2 phases=3 bus1=83pv kV=4.16 kVA=2500 irrad=1 Pmpp=1745
+//New PVSystem.PV2 phases=3 bus1=83 kV=4.16 kVA=2500 irrad=1 Pmpp=65535
+~ temperature=25 PF=-0.87 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad Tdaily=MyTemp
+!~ duty=MyDuty DutyStart=12
+
+!PV 3 at Bus 93
+New Line.L93pv phases=3 Bus1=93 Bus2=93pv r1=1e-3 r0=1e-3 x1=0.000 x0=0.000 c1=0.000 c0=0.000 Length=0.001
+New PVSystem.PV3 phases=3 bus1=93pv kV=4.16 kVA=2500 irrad=1 Pmpp=1745
+//New PVSystem.PV3 phases=3 bus1=93pv kV=4.16 kVA=2500 irrad=1 Pmpp=65535
+~ temperature=25 PF=-0.89 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad Tdaily=MyTemp
+!~ duty=MyDuty DutyStart=12
+
+!PV 4 at Bus 66
+New Line.L66pv phases=3 Bus1=66 Bus2=66pv r1=1e-3 r0=1e-3 x1=0.000 x0=0.000 c1=0.000 c0=0.000 Length=0.001
+New PVSystem.PV4 phases=3 bus1=66pv kV=4.16 kVA=2500 irrad=1 Pmpp=1745
+//New PVSystem.PV4 phases=3 bus1=66pv kV=4.16 kVA=2500 irrad=1 Pmpp=65535
+~ temperature=25 PF=-0.89 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad Tdaily=MyTemp
+!~ duty=MyDuty DutyStart=12
+
+!PV 5 at Bus 51
+New Line.L51pv phases=3 Bus1=51 Bus2=51pv r1=1e-3 r0=1e-3 x1=0.000 x0=0.000 c1=0.000 c0=0.000 Length=0.001
+New PVSystem.PV5 phases=3 bus1=51pv kV=4.16 kVA=2500 irrad=1 Pmpp=1745
+//New PVSystem.PV5 phases=3 bus1=51pv kV=4.16 kVA=2500 irrad=1 Pmpp=65535
+~ temperature=25 PF=1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad Tdaily=MyTemp
+!~ duty=MyDuty DutyStart=12

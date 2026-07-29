@@ -1,0 +1,36 @@
+
+// P-T curve is per unit of rated Pmpp vs temperature
+// This one is for a Pmpp stated at 25 deg
+New XYCurve.MyPvsT  npts=4  xarray=[0  25  75  100]  yarray=[1.2  1.0  0.8  0.6]
+!===========================================================
+// efficiency curve is per unit eff vs per unit power (Defining 4 or 5 points are enough for whole curve)
+New XYCurve.MyEff  npts=4  xarray=[0.1  0.2  0.4  1.0]  yarray=[0.86  0.9  0.93  0.97]
+
+!============================================================
+!Define temperature and irradiance curves
+New LoadShape.MyIrrad npts=24 interval=1
+~ mult=(file=LoadShape_Irradiance_24.csv)
+New Tshape.MyTemp npts=24 interval=1
+~ temp=(file=LoadShape_Temperature_24.csv)
+!New LoadShape.MyDuty npts=24 interval=1
+!~ mult=(0 0 0 0 0 0 0 0 0 0 0 0)
+
+!============================================================
+! Define each PV system of DER1
+
+!PV 1 of DER1 at Bus 108
+New Line.L108pv1 phases=3 Bus1=108 Bus2=108pv1 r1=1e-3 r0=1e-3 x1=0.000 x0=0.000 c1=0.000 c0=0.000 Length=0.001
+New PVSystem.PV108_1 phases=3 bus1=108pv1 kV=4.16 kVA=2500 irrad=1 Pmpp=1745
+~ temperature=25 PF=1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad Tdaily=MyTemp
+
+!Open object=Line.L108pv1 term=1 !This is the command to open the switch
+
+!PV 2 of DER1 at Bus 108
+New Line.L108pv2 phases=3 Bus1=108 Bus2=108pv2 r1=1e-3 r0=1e-3 x1=0.000 x0=0.000 c1=0.000 c0=0.000 Length=0.001
+New PVSystem.PV108_2 phases=3 bus1=108pv2 kV=4.16 kVA=2500 irrad=1 Pmpp=1745
+~ temperature=25 PF=1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad Tdaily=MyTemp
+
+!PV 3 of DER1 at Bus 108
+New Line.L108pv3 phases=3 Bus1=108 Bus2=108pv3 r1=1e-3 r0=1e-3 x1=0.000 x0=0.000 c1=0.000 c0=0.000 Length=0.001
+New PVSystem.PV108_3 phases=3 bus1=108pv3 kV=4.16 kVA=2500 irrad=1 Pmpp=1745
+~ temperature=25 PF=1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad Tdaily=MyTemp

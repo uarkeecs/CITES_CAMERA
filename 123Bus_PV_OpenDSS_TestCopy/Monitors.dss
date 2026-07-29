@@ -1,0 +1,349 @@
+!Arbitrary monitors!
+
+!149 voltage
+New monitor.Bus149Voltage element=line.l115 terminal=1 mode=0
+
+!1 voltage
+New monitor.Bus1Voltage element=line.l115 terminal=2 mode=0
+
+!2 voltage
+New monitor.Bus2Voltage element=line.l1 terminal=2 mode=0
+
+!3 voltage
+New monitor.Bus3Voltage element=line.l2 terminal=2 mode=0
+
+!4 voltage
+New monitor.Bus4Voltage element=line.l4 terminal=2 mode=0
+
+!5 voltage
+New monitor.Bus5Voltage element=line.l5 terminal=2 mode=0
+
+!6 voltage
+New monitor.Bus6Voltage element=line.l6 terminal=2 mode=0
+
+!7 voltage
+New monitor.Bus7Voltage element=line.l7 terminal=1 mode=0
+
+!8 voltage
+New monitor.Bus8Voltage element=line.l7 terminal=2 mode=0
+
+!9 voltage
+New monitor.Bus9Voltage element=line.l9 terminal=2 mode=0
+
+!10 voltage
+New monitor.Bus10Voltage element=line.l15 terminal=2 mode=0
+
+!11 voltage
+New monitor.Bus11Voltage element=line.l14 terminal=2 mode=0
+
+!12 voltage
+New monitor.Bus12Voltage element=line.l8 terminal=2 mode=0
+
+!13 voltage
+New monitor.Bus13Voltage element=line.l13 terminal=1 mode=0
+
+!14 voltage
+New monitor.Bus14Voltage element=line.l11 terminal=2 mode=0
+
+!15 voltage
+New monitor.Bus15Voltage element=line.l16 terminal=1 mode=0
+
+!16 voltage
+New monitor.Bus16Voltage element=line.l16 terminal=2 mode=0
+
+!17 voltage
+New monitor.Bus17Voltage element=line.l17 terminal=2 mode=0
+
+!18 voltage
+New monitor.Bus18Voltage element=line.l19 terminal=1 mode=0
+
+!19 voltage
+New monitor.Bus19Voltage element=line.l18 terminal=2 mode=0
+
+!20 voltage
+New monitor.Bus20Voltage element=line.l20 terminal=2 mode=0
+
+!21 voltage
+New monitor.Bus21Voltage element=line.l19 terminal=2 mode=0
+
+!22 voltage
+New monitor.Bus22Voltage element=line.l21 terminal=2 mode=0
+
+!23 voltage
+New monitor.Bus23Voltage element=line.l22 terminal=2 mode=0
+
+!24 voltage
+New monitor.Bus24Voltage element=line.l23 terminal=2 mode=0
+
+!25 voltage
+New monitor.Bus25Voltage element=line.l24 terminal=2 mode=0
+
+!26 voltage
+New monitor.Bus26Voltage element=line.l25 terminal=2 mode=0
+
+!27 voltage
+New monitor.Bus27Voltage element=line.l27 terminal=2 mode=0
+
+!28 voltage
+New monitor.Bus28Voltage element=line.l26 terminal=2 mode=0
+
+!29 voltage
+New monitor.Bus29Voltage element=line.l30 terminal=2 mode=0
+
+!30 voltage
+New monitor.Bus30Voltage element=line.l31 terminal=2 mode=0
+
+!31 voltage
+New monitor.Bus31Voltage element=line.l28 terminal=2 mode=0
+
+!32 voltage
+New monitor.Bus32Voltage element=line.l33 terminal=2 mode=0
+
+!33 voltage
+New monitor.Bus33Voltage element=line.l29 terminal=2 mode=0
+
+!34 voltage
+New monitor.Bus34Voltage element=line.l34 terminal=1 mode=0
+
+!35 voltage
+New monitor.Bus35Voltage element=line.l36 terminal=1 mode=0
+
+!36 voltage
+New monitor.Bus36Voltage element=line.l35 terminal=2 mode=0
+
+!37 voltage
+New monitor.Bus37Voltage element=line.l37 terminal=2 mode=0
+
+!38 voltage
+New monitor.Bus38Voltage element=line.l38 terminal=2 mode=0
+
+!39 voltage
+New monitor.Bus39Voltage element=line.l39 terminal=2 mode=0
+
+!40 voltage
+New monitor.Bus40Voltage element=line.l41 terminal=1 mode=0
+
+!41 voltage
+New monitor.Bus41Voltage element=line.l40 terminal=2 mode=0
+
+!42 voltage
+New monitor.Bus42Voltage element=line.l41 terminal=2 mode=0
+
+!43 voltage
+New monitor.Bus43Voltage element=line.l42 terminal=2 mode=0
+
+!44 voltage
+New monitor.Bus44Voltage element=line.l43 terminal=2 mode=0
+
+!45 voltage
+New monitor.Bus45Voltage element=line.l44 terminal=2 mode=0
+
+!46 voltage
+New monitor.Bus46Voltage element=line.l46 terminal=2 mode=0
+
+!47 power and voltage
+New monitor.Bus47Power element=load.s47 terminal=1 mode=1 ppolar=no
+New monitor.Bus47Voltage element=line.l45 terminal=2 mode=0
+
+!48 voltage
+New monitor.Bus48Voltage element=line.l47 terminal=2 mode=0
+
+!49 voltage
+New monitor.Bus49Voltage element=line.l48 terminal=2 mode=0
+
+!50 voltage
+New monitor.Bus50Voltage element=line.l49 terminal=2 mode=0
+
+!51 voltage
+New monitor.Bus51Voltage element=line.l50 terminal=2 mode=0
+
+!52 voltage
+New monitor.Bus52Voltage element=line.l52 terminal=1 mode=0
+
+!53 voltage
+New monitor.Bus53Voltage element=line.l52 terminal=2 mode=0
+
+!54 voltage
+New monitor.Bus54Voltage element=line.l53 terminal=2 mode=0
+
+!55 voltage
+New monitor.Bus55Voltage element=line.l54 terminal=2 mode=0
+
+!56 voltage
+New monitor.Bus56Voltage element=line.l56 terminal=2 mode=0
+
+!57 voltage
+New monitor.Bus57Voltage element=line.l55 terminal=2 mode=0
+
+!58 voltage
+New monitor.Bus58Voltage element=line.l57 terminal=2 mode=0
+
+!59 voltage
+New monitor.Bus59Voltage element=line.l59 terminal=2 mode=0
+
+!60 power and voltage
+New monitor.Bus60Power element=load.s60a terminal=1 mode=1 ppolar=no
+New monitor.Bus60Voltage element=line.l58 terminal=2 mode=0
+
+!61 voltage
+New monitor.Bus61Voltage element=line.l60 terminal=2 mode=0
+
+!62 voltage
+New monitor.Bus62Voltage element=line.l61 terminal=2 mode=0
+
+!63 voltage
+New monitor.Bus63Voltage element=line.l62 terminal=2 mode=0
+
+!64 voltage
+New monitor.Bus64Voltage element=line.l63 terminal=2 mode=0
+
+!65 voltage
+New monitor.Bus65Voltage element=line.l64 terminal=2 mode=0
+
+!66 voltage
+New monitor.Bus66Voltage element=line.l65 terminal=2 mode=0
+
+!67 voltage
+New monitor.Bus67Voltage element=line.l67 terminal=1 mode=0
+
+!68 voltage
+New monitor.Bus68Voltage element=line.l66 terminal=2 mode=0
+
+!69 voltage
+New monitor.Bus69Voltage element=line.l69 terminal=2 mode=0
+
+!70 voltage
+New monitor.Bus70Voltage element=line.l70 terminal=2 mode=0
+
+!71 voltage
+New monitor.Bus71Voltage element=line.l71 terminal=2 mode=0
+
+!72 voltage
+New monitor.Bus72Voltage element=line.l67 terminal=2 mode=0
+
+!73 voltage
+New monitor.Bus73Voltage element=line.l72 terminal=2 mode=0
+
+!74 voltage
+New monitor.Bus74Voltage element=line.l74 terminal=2 mode=0
+
+!75 voltage
+New monitor.Bus75Voltage element=line.l75 terminal=2 mode=0
+
+!76 voltage
+New monitor.Bus76Voltage element=line.l73 terminal=2 mode=0
+
+!77 voltage
+New monitor.Bus77Voltage element=line.l76 terminal=2 mode=0
+
+!78 voltage
+New monitor.Bus78Voltage element=line.l78 terminal=2 mode=0
+
+!79 voltage
+New monitor.Bus79Voltage element=line.l79 terminal=2 mode=0
+
+!80 voltage
+New monitor.Bus80Voltage element=line.l80 terminal=2 mode=0
+
+!81 voltage
+New monitor.Bus81Voltage element=line.l81 terminal=2 mode=0
+
+!82 voltage
+New monitor.Bus82Voltage element=line.l82 terminal=2 mode=0
+
+!83 voltage
+New monitor.Bus83Voltage element=line.l84 terminal=2 mode=0
+
+!84 voltage
+New monitor.Bus84Voltage element=line.l83 terminal=2 mode=0
+
+!85 voltage
+New monitor.Bus85Voltage element=line.l85 terminal=2 mode=0
+
+!86 voltage
+New monitor.Bus86Voltage element=line.l77 terminal=2 mode=0
+
+!87 voltage
+New monitor.Bus87Voltage element=line.l86 terminal=2 mode=0
+
+!88 voltage
+New monitor.Bus88Voltage element=line.l87 terminal=2 mode=0
+
+!89 voltage
+New monitor.Bus89Voltage element=line.l88 terminal=2 mode=0
+
+!90 voltage
+New monitor.Bus90Voltage element=line.l89 terminal=2 mode=0
+
+!91 voltage
+New monitor.Bus91Voltage element=line.l90 terminal=2 mode=0
+
+!92 voltage
+New monitor.Bus92Voltage element=line.l91 terminal=2 mode=0
+
+!93 voltage
+New monitor.Bus93Voltage element=line.l92 terminal=2 mode=0
+
+!94 voltage
+New monitor.Bus94Voltage element=line.l93 terminal=2 mode=0
+
+!95 voltage
+New monitor.Bus95Voltage element=line.l94 terminal=2 mode=0
+
+!96 voltage
+New monitor.Bus96Voltage element=line.l95 terminal=2 mode=0
+
+!97 voltage
+New monitor.Bus97Voltage element=line.l68 terminal=2 mode=0
+
+!98 voltage
+New monitor.Bus98Voltage element=line.l96 terminal=2 mode=0
+
+!99 voltage
+New monitor.Bus99Voltage element=line.l97 terminal=2 mode=0
+
+!100 voltage
+New monitor.Bus100Voltage element=line.l98 terminal=2 mode=0
+
+!101 voltage
+New monitor.Bus101Voltage element=line.l118 terminal=2 mode=0
+
+!102 voltage
+New monitor.Bus102Voltage element=line.l100 terminal=2 mode=0
+
+!103 voltage
+New monitor.Bus103Voltage element=line.l102 terminal=2 mode=0
+
+!104 voltage
+New monitor.Bus104Voltage element=line.l102 terminal=2 mode=0
+
+!105 voltage
+New monitor.Bus105Voltage element=line.l101 terminal=2 mode=0
+
+!106 voltage
+New monitor.Bus106Voltage element=line.l104 terminal=2 mode=0
+
+!107 voltage
+New monitor.Bus107Voltage element=line.l106 terminal=2 mode=0
+
+!108 power and voltage
+New monitor.Bus109Power element=load.s109a terminal=1 mode=1 ppolar=no
+New monitor.Bus108Voltage element=line.l108 terminal=1 mode=0
+
+!109 voltage
+New monitor.Bus109Voltage element=line.l107 terminal=2 mode=0
+
+!110 voltage
+New monitor.Bus110Voltage element=line.l109 terminal=2 mode=0
+
+!111 voltage
+New monitor.Bus111Voltage element=line.l110 terminal=2 mode=0
+
+!112 voltage
+New monitor.Bus112Voltage element=line.l111 terminal=2 mode=0
+
+!113 voltage
+New monitor.Bus113Voltage element=line.l112 terminal=2 mode=0
+
+!114 voltage
+New monitor.Bus114Voltage element=line.l113 terminal=2 mode=0

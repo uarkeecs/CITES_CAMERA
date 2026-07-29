@@ -1,0 +1,14 @@
+! BESS are installed for Inverters 1 and 2 only.
+
+! Define the daily profiles of the battery
+New Loadshape.BESS_nominal npts=24 interval=1 mult=(file=LoadShape_BatteryNormal_24.csv)
+New Loadshape.BESS_zeroes npts=24 interval=1 mult=(file=LoadShape_BatteryZero_24.csv)
+New Loadshape.BESS_reversed npts=24 interval=1 mult=(file=LoadShape_BatteryReverse_24.csv)
+
+! Instantiate the two BESSes
+New Storage.BESS1 phases=3 Bus1=108pv1 kV=4.16 kW=375 kWrated=375 kWhrated=750
+~ dispmode=follow daily=BESS_nominal
+New Storage.BESS2 phases=3 Bus1=108pv2 kV=4.16 kW=375 kWrated=375 kWhrated=750
+~ dispmode=follow daily=BESS_nominal
+
+!kW and kWh are based on 750 LFP KORE block
